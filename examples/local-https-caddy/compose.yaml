@@ -25,7 +25,7 @@ services:
       - data-service
     restart: unless-stopped
   data-service:
-    image: ghcr.io/havelo-app/havelo-storage:0.1.2
+    image: ghcr.io/havelo-app/havelo-storage:0.2.0
     environment:
       # Caddy forwards each client's address from this private network, so
       # every device keeps its own rate-limit allowance.

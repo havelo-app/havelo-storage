@@ -9,7 +9,7 @@
 name: havelo-storage
 services:
   data-service:
-    image: ghcr.io/havelo-app/havelo-storage:0.1.2
+    image: ghcr.io/havelo-app/havelo-storage:0.2.0
     ports:
       - "3210:3210"
     volumes:

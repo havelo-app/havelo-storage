@@ -112,3 +112,27 @@ docker compose up -d
 `migrate` first writes a verified backup to the file you name (use a new name
 each time) and changes nothing if any step fails. Keep that backup with the
 previous image version until the new one has run well.
+
+## 9. Connect an agent
+
+An AI agent such as Claude Code can set up a dashboard for you: arrange
+Favorites and views, change the appearance, customize device cards and write
+custom cards. It never controls your devices.
+
+In Havelo, open Settings → Connections → Storage → **Agents** and choose
+**Connect an agent**. Choose whether it can change things or only read, then
+copy what Havelo shows into the agent: for Claude Code, run the command in a
+terminal. The token is shown once. The agent reaches this server at the
+address devices use, followed by `/mcp`, so run it on a computer that reaches
+that address.
+
+An agent can do what its person can, and no more: on a dashboard someone shared
+with you as a User, it changes only your own Favorites, views and appearance.
+It works from the dashboard's items and Home Assistant entities that your apps
+report to this server: names, IDs and integration details, never their states.
+Each device shows an agent's changes when it next syncs, such as when Havelo
+opens. Remove an agent on the same page; removing a person from a dashboard, or
+deleting it, removes their agents too.
+
+Over plain HTTP the agent's token travels unencrypted, as devices' sessions do;
+use it on a network you trust.

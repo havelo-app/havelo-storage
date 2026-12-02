@@ -11,4 +11,4 @@ configuration:
       How much each person can keep, counting saved maps and cards. Defaults
       to 64 MiB.
 network:
-  3210/tcp: Havelo devices connect here.
+  3210/tcp: Havelo devices and agents connect here.

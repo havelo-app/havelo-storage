@@ -1,5 +1,5 @@
 name: Havelo Storage
-version: "0.1.2"
+version: "0.2.0"
 image: ghcr.io/havelo-app/havelo-storage-ha-{arch}
 slug: havelo_storage
 description: Keeps Havelo's favorites, views, cards and maps in sync across your devices
@@ -11,7 +11,7 @@ boot: auto
 ports:
   3210/tcp: 3210
 ports_description:
-  3210/tcp: Havelo devices connect here
+  3210/tcp: Havelo devices and agents connect here
 watchdog: http://[HOST]:[PORT:3210]/health/ready
 homeassistant_api: true
 backup: hot

@@ -29,6 +29,16 @@ Devices connect over HTTP on your local network. For HTTPS, put the port
 behind `tailscale serve` or a reverse proxy with a trusted certificate, and use
 that address.
 
+## Connect an agent
+
+An AI agent such as Claude Code can set up a dashboard for you: Favorites,
+views, appearance, device cards and custom cards. In Havelo, open **Settings →
+Connections → Storage → Agents** and choose **Connect an agent**, then copy
+what Havelo shows into the agent; the token is shown once. The agent connects
+to this app at `http://homeassistant.local:3210/mcp` (or the address your
+devices use), so run it on a computer on the same network. It can do only what
+its person can, and never controls devices.
+
 ## Updates
 
 New versions appear under **Settings → Updates**. Keep the backup option on when

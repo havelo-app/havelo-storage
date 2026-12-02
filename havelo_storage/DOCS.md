@@ -29,6 +29,12 @@ Devices connect over HTTP on your local network. For HTTPS, put the port
 behind `tailscale serve` or a reverse proxy with a trusted certificate, and use
 that address.
 
+## Updates
+
+New versions appear under **Settings → Updates**. Keep the backup option on when
+you update: a version that changes how data is stored upgrades it when the app
+starts, and that backup is how you return to the earlier version.
+
 ## Backups
 
 Home Assistant backups include this app's data. Restoring one brings the data

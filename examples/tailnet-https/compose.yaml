@@ -28,7 +28,7 @@ services:
       - net_admin
     restart: unless-stopped
   data-service:
-    image: ghcr.io/havelo-app/havelo-storage:0.1.1
+    image: ghcr.io/havelo-app/havelo-storage:0.1.2
     network_mode: service:tailscale
     depends_on:
       - tailscale

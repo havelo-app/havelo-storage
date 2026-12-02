@@ -1,5 +1,5 @@
 name: Havelo Storage
-version: "0.1.1"
+version: "0.1.2"
 image: ghcr.io/havelo-app/havelo-storage-ha-{arch}
 slug: havelo_storage
 description: Keeps Havelo's favorites, views, cards and maps in sync across your devices

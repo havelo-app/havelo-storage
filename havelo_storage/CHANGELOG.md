@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.3.0
+
+- Devices with Havelo on screen pick up changes from your other devices and
+  agents within moments, including wall tablets that stay open. The stream
+  carries no data and closes when Havelo is in the background or in kiosk
+  standby.
+- Limit what each person can control, for everything or by room and card: ask
+  first, view only or hidden.
+- Setup codes use your Home Assistant's own name and the port you chose.
+- Agents know the new device cards and can use the dashboard background's colors.
+- This version changes how data is stored and upgrades it when the app starts,
+  keeping a copy of the earlier data.
+
 ## 0.2.0
 
 - AI agents such as Claude Code can set up your dashboard: Favorites, views,

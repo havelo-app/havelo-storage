@@ -16,9 +16,9 @@ device? Use a setup invitation** and paste it. A code works once, for 10
 minutes.
 
 The app's **Log** also shows a setup QR code for each address in its
-configuration (`homeassistant.local` by default). If your devices reach Home
-Assistant another way, such as by IP address or a tailnet name, add it there
-and restart the app for a new code.
+configuration (this Home Assistant's own name, such as `homeassistant.local`,
+by default). If your devices reach Home Assistant another way, such as by IP
+address or a tailnet name, add it there and restart the app for a new code.
 
 After the first device, each new device shows an approval code that a
 connected device approves.

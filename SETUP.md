@@ -71,6 +71,22 @@ shows an approval QR code. On a device that's already connected, choose
 **Approve a device** and scan it. Owners can approve it for **Another
 person**, who gets their own private data.
 
+### Your household
+
+In **People and sharing**, make the rest of the house Users. They use the
+dashboard, and don't get Wi-Fi switches, restarts, firmware updates or any card
+you set to Admins only.
+
+Sign in on their device with a Home Assistant user of their own that isn't an
+administrator. Don't use Transfer settings from your phone: it copies your own
+Home Assistant access.
+
+To change one card, hold it, choose Customize and set Visibility.
+
+To limit one person, open them in **People and sharing**: set their Controls, and
+any rooms or cards that should differ. Give a wall tablet its own name and set it
+to View only.
+
 ## 6. Keep backups somewhere else
 
 The service makes a verified backup every day into the `havelo-backups` volume,
@@ -130,8 +146,8 @@ An agent can do what its person can, and no more: on a dashboard someone shared
 with you as a User, it changes only your own Favorites, views and appearance.
 It works from the dashboard's items and Home Assistant entities that your apps
 report to this server: names, IDs and integration details, never their states.
-Each device shows an agent's changes when it next syncs, such as when Havelo
-opens. Remove an agent on the same page; removing a person from a dashboard, or
+Devices with Havelo on screen show an agent's changes within moments; others
+when Havelo next opens. Remove an agent on the same page; removing a person from a dashboard, or
 deleting it, removes their agents too.
 
 Over plain HTTP the agent's token travels unencrypted, as devices' sessions do;

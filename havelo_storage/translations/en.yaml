@@ -3,8 +3,8 @@ configuration:
     name: Addresses
     description: >-
       How your devices reach Home Assistant, used in setup codes: a name such
-      as homeassistant.local, an IP address or a tailnet name. Add the port if
-      you changed it. Defaults to homeassistant.local.
+      as homeassistant.local, an IP address or a tailnet name. Defaults to this
+      Home Assistant's own name.
   storage_limit_mib:
     name: Storage per person (MiB)
     description: >-

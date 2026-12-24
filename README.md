@@ -11,3 +11,7 @@ Then install **Havelo Storage** from the app store. Or add `https://github.com/h
 ## Docker on Linux (amd64 or ARM64)
 
 The image is `ghcr.io/havelo-app/havelo-storage`. Pick an example in [`examples/`](examples) and follow the [setup guide](SETUP.md).
+
+## License
+
+Havelo Storage is proprietary software, free to run for your own household or organization. See the [license](LICENSE.md).

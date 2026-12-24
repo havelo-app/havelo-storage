@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1
+
+- Updates a package that had a known security problem. The problem was in a part
+  Storage doesn't use.
+- Adds a [license](https://github.com/havelo-app/havelo-storage/blob/main/LICENSE.md):
+  Storage is free to run for your own household or organization.
+
 ## 0.3.0
 
 - Devices with Havelo on screen pick up changes from your other devices and

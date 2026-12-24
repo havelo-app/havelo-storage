@@ -84,8 +84,9 @@ Home Assistant access.
 To change one card, hold it, choose Customize and set Visibility.
 
 To limit one person, open them in **People and sharing**: set their Controls, and
-any rooms or cards that should differ. Give a wall tablet its own name and set it
-to View only.
+any rooms or cards that should differ. Havelo applies them on every device that
+person uses, on top of their Home Assistant permissions. Give a wall tablet its
+own name and set it to View only.
 
 ## 6. Keep backups somewhere else
 
